@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shiv Āhār — Pure Satvik Snacks & Namkeen</title>
+  <meta name="description" content="Women‑led, 100% satvik Indian snacks & namkeen — no onion, no garlic. Fresh, hygienic, handmade."/>
+  <meta property="og:title" content="Shiv Āhār — Satvik Snacks" />
+  <meta property="og:description" content="Pure satvik namkeen & snacks, handmade with devotion. Women‑led. No onion, no garlic." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#ff6a1a',
+              dark: '#e65c0a',
+              soft: '#fff3e9'
+            }
+          },
+          fontFamily: { body: ['Poppins','ui-sans-serif','system-ui'], display: ['Playfair Display','serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    .shadow-soft{box-shadow:0 10px 25px rgba(0,0,0,.08)}
+    .glass{backdrop-filter:saturate(150%) blur(10px);background:rgba(255,255,255,.1)}
+    .chip{border:1px solid rgba(255,255,255,.45)}
+    .bg-hero{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55)),url('./download\ \(29\).jpeg') center/cover no-repeat}
+  </style>
+</head>
+<body class="font-body text-slate-800">
+  <!-- NAV -->
+  <header class="fixed inset-x-0 top-0 z-50 bg-white/80 glass border-b border-white/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+     <a href="#home" class="flex items-center gap-3">
+  <img src="./download (31).jpeg" alt="Shiv Āhār Logo" class="w-10 h-10 rounded-full">
+  <span class="font-display text-xl text-brand">Shiv Āhār</span>
+</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-brand">About</a>
+        <a href="#menu" class="hover:text-brand">Menu</a>
+        <a href="#process" class="hover:text-brand">Purity</a>
+        <a href="#reviews" class="hover:text-brand">Reviews</a>
+        <a href="#faq" class="hover:text-brand">FAQ</a>
+        <a href="#order" class="px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark shadow-soft">Order</a>
+      </nav>
+      <button id="openNav" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-slate-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileNav" class="md:hidden hidden border-t bg-white">
+      <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col gap-3 text-sm">
+        <a href="#about" class="hover:text-brand">About</a>
+        <a href="#menu" class="hover:text-brand">Menu</a>
+        <a href="#process" class="hover:text-brand">Purity</a>
+        <a href="#reviews" class="hover:text-brand">Reviews</a>
+        <a href="#faq" class="hover:text-brand">FAQ</a>
+        <a href="#order" class="px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark text-center">Order</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="bg-hero min-h-[90vh] flex items-center justify-center text-center text-white pt-16">
+    <div class="max-w-4xl px-6">
+      <div class="chip inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm/relaxed mb-6 bg-white/10">
+        <span>Women‑Led</span><span>•</span><span>100% Satvik</span><span>•</span><span>No Onion, No Garlic</span>
+      </div>
+      <h1 class="font-display text-5xl md:text-6xl font-bold mb-4">Shiv Āhār</h1>
+      <p class="text-lg md:text-xl text-white/90 mb-8">Sacred flavors from our home to yours. Pure satvik namkeen & timeless Indian snacks—crafted with devotion, hygiene, and small‑batch freshness.</p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#menu" class="px-6 py-3 rounded-full bg-brand hover:bg-brand-dark shadow-soft">Browse Menu</a>
+        <a href="#order" class="px-6 py-3 rounded-full border border-white/70 hover:bg-white hover:text-slate-900">Order on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 bg-brand-soft">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+      <img class="rounded-2xl shadow-soft w-full object-cover" src="./piclumen-1755875919367.png" alt="Women preparing traditional Indian snacks in a clean kitchen"/>
+      <div>
+        <h2 class="font-display text-3xl md:text-4xl text-slate-900 mb-4">Homemade. Satvik. Seriously Good.</h2>
+        <p class="text-slate-700 leading-relaxed mb-6">Shiv Āhār is more than just snacks — it is an offering of love and devotion.  
+  Every recipe is rooted in the purity of satvik tradition, prepared with care and  
+  the same warmth as a home-cooked meal. For us, food is seva — a way to share  
+  health, happiness, and the taste of home with every bite.</p>
+        <ul class="grid sm:grid-cols-2 gap-3 text-sm">
+          <li class="bg-white rounded-xl p-3 shadow-soft">🔸 Small‑batch, hand‑fried</li>
+          <li class="bg-white rounded-xl p-3 shadow-soft">🔸 Clean ingredients only</li>
+          <li class="bg-white rounded-xl p-3 shadow-soft">🔸 Temple‑friendly satvik</li>
+          <li class="bg-white rounded-xl p-3 shadow-soft">🔸 Women‑led collective</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU + FILTERS -->
+  <section id="menu" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-end justify-between gap-6 flex-wrap">
+        <div>
+          <h2 class="font-display text-3xl md:text-4xl text-slate-900">Our Snack Menu</h2>
+          <p class="text-slate-600 mt-2">Tap a chip to filter. Add to cart and checkout on WhatsApp ✨</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button data-filter="all" class="filter-chip px-4 py-2 rounded-full bg-slate-900 text-white">All</button>
+          <button data-filter="namkeen" class="filter-chip px-4 py-2 rounded-full bg-slate-100">Namkeen</button>
+          <button data-filter="sweet" class="filter-chip px-4 py-2 rounded-full bg-slate-100">Sweets</button>
+          <button data-filter="baked" class="filter-chip px-4 py-2 rounded-full bg-slate-100">Baked</button>
+          <button data-filter="fasting" class="filter-chip px-4 py-2 rounded-full bg-slate-100">Upvas</button>
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+        <!-- Product Card Template repeated -->
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="namkeen" data-id="mathri" data-name="Crispy Mathri" data-price="150">
+          <img class="h-48 w-full object-cover" src="./mathri.jpeg" alt="Crispy Mathri"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Crispy Mathri</h3>
+            <p class="text-sm text-slate-600 mt-1">Flaky, golden mathri with ajwain. Classic tea‑time OG.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹150 / 250g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="namkeen" data-id="chakli" data-name="Spiral Chakli" data-price="180">
+          <img class="h-48 w-full object-cover" src="./chakli.jpeg" alt="Spiral Chakli"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Spiral Chakli</h3>
+            <p class="text-sm text-slate-600 mt-1">Crisp, spiral murukku made with rice & lentil flour.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹180 / 250g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="namkeen" data-id="sev" data-name="Masala Sev" data-price="120">
+          <img class="h-48 w-full object-cover" src="./sev.jpeg" alt="Masala Sev"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Masala Sev</h3>
+            <p class="text-sm text-slate-600 mt-1">Thin, crispy besan sev with gentle spice.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹120 / 250g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="namkeen" data-id="chivda" data-name="Poha Chivda" data-price="160">
+          <img class="h-48 w-full object-cover" src="./poha namkeen.jpeg" alt="Poha Chivda"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Poha Chivda</h3>
+            <p class="text-sm text-slate-600 mt-1">Light poha mix with peanuts & curry leaves.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹160 / 250g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="namkeen" data-id="moong" data-name="Moong Dal Namkeen" data-price="140">
+          <img class="h-48 w-full object-cover" src="./poha namkeen.jpeg" alt="Moong Dal Namkeen"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Moong Dal Namkeen</h3>
+            <p class="text-sm text-slate-600 mt-1">Lightly fried, perfectly salted protein‑rich dal.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹140 / 200g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="baked" data-id="khakhra" data-name="Jeera Khakhra (Baked)" data-price="110">
+          <img class="h-48 w-full object-cover" src="./baked.jpeg" alt="Khakhra"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Jeera Khakhra (Baked)</h3>
+            <p class="text-sm text-slate-600 mt-1">Thin, baked whole‑wheat khakhra with jeera.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹110 / pack</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="fasting" data-id="farali" data-name="Farali Chivda (Upvas)" data-price="170">
+          <img class="h-48 w-full object-cover" src="./upwas.jpeg" alt="Farali Chivda"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Farali Chivda (Upvas)</h3>
+            <p class="text-sm text-slate-600 mt-1">Shengdana, sabudana, and rock‑salt mix.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹170 / 200g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="sweet" data-id="til" data-name="Til Ladoo" data-price="180">
+          <img class="h-48 w-full object-cover" src="./till.jpeg" alt="Til Ladoo"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Til Ladoo</h3>
+            <p class="text-sm text-slate-600 mt-1">Sesame‑jaggery laddoos that taste like Makar Sankranti.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹180 / 250g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="sweet" data-id="besan" data-name="Besan Ladoo" data-price="200">
+          <img class="h-48 w-full object-cover" src="./besan.jpeg" alt="Besan Ladoo"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Besan Ladoo</h3>
+            <p class="text-sm text-slate-600 mt-1">Slow‑roasted ghee laddoos, melt‑in‑mouth.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹200 / 250g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card bg-white rounded-2xl shadow-soft overflow-hidden border" data-cat="sweet" data-id="chikki" data-name="Peanut Chikki" data-price="130">
+          <img class="h-48 w-full object-cover" src="./chikki.jpeg" alt="Peanut Chikki"/>
+          <div class="p-5">
+            <h3 class="font-display text-xl">Peanut Chikki</h3>
+            <p class="text-sm text-slate-600 mt-1">Roasted peanuts locked in jaggery crunch.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">₹130 / 200g</span>
+              <button class="add px-4 py-2 rounded-full bg-brand text-white hover:bg-brand-dark">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PURITY / PROCESS -->
+  <section id="process" class="py-20 bg-brand-soft">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="font-display text-3xl md:text-4xl text-slate-900 text-center">Our 5‑Step Purity Protocol</h2>
+      <div class="grid md:grid-cols-5 gap-4 mt-10">
+        <div class="bg-white rounded-xl p-5 shadow-soft text-center"><div class="text-2xl">🧼</div><h4 class="font-semibold mt-2">Hygiene First</h4><p class="text-sm text-slate-600">Clean utensils, gloves, hairnets.</p></div>
+        <div class="bg-white rounded-xl p-5 shadow-soft text-center"><div class="text-2xl">🌾</div><h4 class="font-semibold mt-2">Good Grains</h4><p class="text-sm text-slate-600">Quality flours & oils only.</p></div>
+        <div class="bg-white rounded-xl p-5 shadow-soft text-center"><div class="text-2xl">🛕</div><h4 class="font-semibold mt-2">Satvik Only</h4><p class="text-sm text-slate-600">No onion, no garlic, ever.</p></div>
+        <div class="bg-white rounded-xl p-5 shadow-soft text-center"><div class="text-2xl">🔥</div><h4 class="font-semibold mt-2">Small Batches</h4><p class="text-sm text-slate-600">Crisp texture, consistent taste.</p></div>
+        <div class="bg-white rounded-xl p-5 shadow-soft text-center"><div class="text-2xl">📦</div><h4 class="font-semibold mt-2">Fresh Pack</h4><p class="text-sm text-slate-600">Sealed for crunch & aroma.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="font-display text-3xl md:text-4xl text-slate-900 text-center">Loved by Families</h2>
+      <div class="grid md:grid-cols-3 gap-6 mt-10">
+        <figure class="bg-brand-soft rounded-2xl p-6 shadow-soft"><blockquote class="text-slate-700">“Chakli crunch is illegal levels of good. And no onion‑garlic is a big win for pooja days.”</blockquote><figcaption class="mt-3 font-semibold">— Aarti S.</figcaption></figure>
+        <figure class="bg-brand-soft rounded-2xl p-6 shadow-soft"><blockquote class="text-slate-700">“Mathri tastes like my nani’s jar. Clean oil, zero heaviness. 10/10.”</blockquote><figcaption class="mt-3 font-semibold">— Rohan M.</figcaption></figure>
+        <figure class="bg-brand-soft rounded-2xl p-6 shadow-soft"><blockquote class="text-slate-700">“Fast delivery and perfect packing. Kids demolished the sev.”</blockquote><figcaption class="mt-3 font-semibold">— Neha T.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 bg-brand-soft">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="font-display text-3xl md:text-4xl text-slate-900 text-center">FAQ</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl p-5 shadow-soft"><h4 class="font-semibold">Shelf life?</h4><p class="text-sm text-slate-600">Sealed packs stay fresh ~30 days. Store cool & dry.</p></div>
+        <div class="bg-white rounded-xl p-5 shadow-soft"><h4 class="font-semibold">Shipping?</h4><p class="text-sm text-slate-600">We courier pan‑India. Local deliveries same/next day.</p></div>
+        <div class="bg-white rounded-xl p-5 shadow-soft"><h4 class="font-semibold">Custom spice?</h4><p class="text-sm text-slate-600">Mild / Medium / Hot available—add a note at checkout.</p></div>
+        <div class="bg-white rounded-xl p-5 shadow-soft"><h4 class="font-semibold">Temple‑safe?</h4><p class="text-sm text-slate-600">Yes. Strictly satvik: no onion, no garlic.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER / CONTACT -->
+  <section id="order" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="font-display text-3xl md:text-4xl text-slate-900">Place Your Order</h2>
+        <p class="text-slate-600 mt-2">Add items to cart above, then checkout on WhatsApp. Or message us directly.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 mt-8">
+        <div class="md:col-span-2 bg-brand-soft rounded-2xl p-6 shadow-soft">
+          <h3 class="font-semibold mb-3">Quick Message</h3>
+          <form id="quickForm" class="grid sm:grid-cols-2 gap-4">
+            <input required class="px-4 py-3 rounded-xl border" name="name" placeholder="Your name" />
+            <input required class="px-4 py-3 rounded-xl border" name="city" placeholder="City / Pincode" />
+            <textarea class="sm:col-span-2 px-4 py-3 rounded-xl border" name="note" placeholder="Message (spice level, gift note, timing)"></textarea>
+            <button class="sm:col-span-2 px-5 py-3 rounded-full bg-brand text-white hover:bg-brand-dark" type="submit">Message on WhatsApp</button>
+          </form>
+        </div>
+        <div class="bg-slate-50 rounded-2xl p-6 shadow-soft">
+          <h3 class="font-semibold mb-2">Contact</h3>
+          <p class="text-sm text-slate-600">Phone / WhatsApp:<br><span class="font-medium">+91 8982629237</span></p>
+          <p class="text-sm text-slate-600 mt-2">Email:<br><span class="font-medium">purmila762@gmail.com</span></p>
+          <p class="text-sm text-slate-600 mt-2">Hours:<br><span class="font-medium">Mon–Sat, 7am–7pm</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING CART BUTTON -->
+  <button id="cartBtn" class="fixed bottom-6 right-6 z-40 px-5 py-3 rounded-full bg-brand text-white shadow-soft flex items-center gap-2">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4"/><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></svg>
+    <span>Cart</span><span id="cartCount" class="ml-1 inline-flex items-center justify-center text-xs w-5 h-5 rounded-full bg-white text-brand">0</span>
+  </button>
+
+  <!-- CART DRAWER -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/50" id="closeCart"></div>
+    <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-white p-5 shadow-xl">
+      <div class="flex items-center justify-between border-b pb-3">
+        <h3 class="font-display text-2xl">Your Cart</h3>
+        <button id="xCart" class="p-2 rounded-full border">✕</button>
+      </div>
+      <div id="cartItems" class="divide-y max-h-[60vh] overflow-auto my-4"></div>
+      <div class="border-t pt-4">
+        <div class="flex items-center justify-between text-lg font-semibold">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+        <button id="checkout" class="mt-4 w-full px-5 py-3 rounded-full bg-brand text-white hover:bg-brand-dark">Checkout on WhatsApp</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 text-white py-10">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-brand text-white grid place-content-center font-display text-xl">शि</div>
+        <div>
+          <p class="font-display text-lg">Shiv Āhār</p>
+          <p class="text-sm text-white/70">Pure Satvik Namkeen & Snacks</p>
+        </div>
+      </div>
+      <nav class="flex items-center gap-5 text-sm">
+        <a href="#about" class="hover:text-brand">About</a>
+        <a href="#menu" class="hover:text-brand">Menu</a>
+        <a href="#process" class="hover:text-brand">Purity</a>
+        <a href="#reviews" class="hover:text-brand">Reviews</a>
+        <a href="#order" class="hover:text-brand">Order</a>
+      </nav>
+      <p class="text-xs text-white/60">© 2025 Shiv Āhār. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // --- Mobile nav toggle ---
+    document.getElementById('openNav').addEventListener('click',()=>{
+      document.getElementById('mobileNav').classList.toggle('hidden')
+    })
+
+    // --- Smooth scroll for all anchor links ---
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id=a.getAttribute('href');
+        if(id.length>1){ e.preventDefault(); document.querySelector(id).scrollIntoView({behavior:'smooth',block:'start'}) }
+      })
+    })
+
+    // --- Filter chips ---
+    const chips=[...document.querySelectorAll('.filter-chip')]
+    chips.forEach(ch=>ch.addEventListener('click',()=>{
+      chips.forEach(c=>c.classList.replace('bg-slate-900','bg-slate-100'))
+      chips.forEach(c=>c.classList.remove('text-white'))
+      ch.classList.add('bg-slate-900','text-white')
+      const f=ch.dataset.filter
+      document.querySelectorAll('#productGrid .card').forEach(card=>{
+        card.style.display=(f==='all'||card.dataset.cat===f)?'block':'none'
+      })
+    }))
+
+    // --- Mini cart state ---
+    const cart={}; // id -> {name, price, qty}
+    const countEl=document.getElementById('cartCount');
+    const totalEl=document.getElementById('cartTotal');
+    const itemsEl=document.getElementById('cartItems');
+
+    function formatINR(n){return '₹'+n.toLocaleString('en-IN')}
+
+    function renderCart(){
+      itemsEl.innerHTML=''
+      let total=0, count=0
+      Object.values(cart).forEach(it=>{
+        total+=it.price*it.qty; count+=it.qty
+        const row=document.createElement('div')
+        row.className='py-3 flex items-center justify-between gap-3'
+        row.innerHTML=`<div><div class="font-medium">${it.name}</div><div class="text-sm text-slate-500">${formatINR(it.price)} × ${it.qty}</div></div>
+          <div class="flex items-center gap-2">
+            <button class="px-3 py-1 rounded-full border" data-act="dec">−</button>
+            <button class="px-3 py-1 rounded-full border" data-act="inc">+</button>
+            <button class="px-3 py-1 rounded-full border" data-act="del">✕</button>
+          </div>`
+        row.querySelector('[data-act="dec"]').onclick=()=>{ if(it.qty>1){it.qty--} else {delete cart[it.id]} renderCart() }
+        row.querySelector('[data-act="inc"]').onclick=()=>{ it.qty++; renderCart() }
+        row.querySelector('[data-act="del"]').onclick=()=>{ delete cart[it.id]; renderCart() }
+        itemsEl.appendChild(row)
+      })
+      countEl.textContent=count
+      totalEl.textContent=formatINR(total)
+    }
+
+    // Add buttons
+    document.querySelectorAll('#productGrid .add').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const card=btn.closest('.card')
+        const id=card.dataset.id
+        const name=card.dataset.name
+        const price=Number(card.dataset.price)
+        if(!cart[id]) cart[id]={id,name,price,qty:0}
+        cart[id].qty++
+        renderCart()
+      })
+    })
+
+    // Drawer open/close
+    const drawer=document.getElementById('cartDrawer')
+    document.getElementById('cartBtn').onclick=()=>{drawer.classList.remove('hidden')}
+    document.getElementById('closeCart').onclick=()=>{drawer.classList.add('hidden')}
+    document.getElementById('xCart').onclick=()=>{drawer.classList.add('hidden')}
+
+    // Checkout -> WhatsApp
+    const PHONE='+918982629237' // TODO: replace with your number in international format
+    document.getElementById('checkout').onclick=()=>{
+      if(!Object.keys(cart).length){alert('Cart is empty');return}
+      let lines=['Shiv Āhār — New Order']
+      Object.values(cart).forEach(it=>lines.push(`• ${it.name} — ${it.qty} × ${it.price} = ₹${it.qty*it.price}`))
+      const sum=Object.values(cart).reduce((a,b)=>a+b.price*b.qty,0)
+      lines.push(`Total: ₹${sum}`)
+      const url=`https://wa.me/${PHONE}?text=${encodeURIComponent(lines.join('\n'))}`
+      window.open(url,'_blank')
+    }
+
+    // Quick message form -> WhatsApp
+    document.getElementById('quickForm').addEventListener('submit',e=>{
+      e.preventDefault()
+      const d=new FormData(e.target)
+      const msg=`Inquiry — Shiv Āhār%0AName: ${d.get('name')}%0ACity: ${d.get('city')}%0ANote: ${d.get('note')||''}`
+      window.open(`https://wa.me/${PHONE}?text=${msg}`,'_blank')
+    })
+  </script>
+</body>
+</html>
